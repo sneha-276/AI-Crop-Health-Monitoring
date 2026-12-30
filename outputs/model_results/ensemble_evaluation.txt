@@ -1,0 +1,17 @@
+Ensemble Model Accuracy: 0.9989
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     Healthy       1.00      1.00      1.00     18034
+    Moderate       0.99      1.00      1.00    813768
+    Stressed       1.00      1.00      1.00   3037814
+
+    accuracy                           1.00   3869616
+   macro avg       1.00      1.00      1.00   3869616
+weighted avg       1.00      1.00      1.00   3869616
+
+Confusion Matrix:
+[[  18034       0       0]
+ [      0  813768       0]
+ [      0    4167 3033647]]
